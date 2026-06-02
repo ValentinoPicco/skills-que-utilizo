@@ -6,9 +6,9 @@ El propósito de este repositorio es exhibir las *skills* que utilizo en el día
 
 Creo que el uso de agentes de IA hoy en día es necesario para no quedarse atrás en un mundo que avanza muy rápido. Pero usar la IA por sí sola no siempre alcanza; incorporar y afinar estas *skills* es lo que verdaderamente ayuda a lograr resultados de alta calidad y resolver problemas específicos.
 
-## Un trabajo en equipo
+## Soy quien mantiene el control
 
-Veo a la inteligencia artificial como mi ayudante, no como un reemplazo de mi capacidad. La utilizo a conciencia y siempre bajo mi propio criterio. Todo lo que desarrollo junto a la IA pasa por mi revisión y para verificar que el resultado sea el adecuado para la tarea del momento, asegurando que la tecnología me potencie para hacer un mejor trabajo, manteniendo siempre el control.
+Veo a la inteligencia artificial como mi ayudante, no como un reemplazo de mi capacidad. La utilizo a conciencia y con criterio. Todo lo que desarrollo junto a la IA pasa por mi revisión y para verificar que el resultado sea el adecuado para la tarea del momento, asegurando que la tecnología me potencie para hacer un mejor trabajo, manteniendo siempre el control.
 
 ## Cada skill y su utilidad
 
